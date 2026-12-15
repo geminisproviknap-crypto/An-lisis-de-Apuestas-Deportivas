@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Análisis Deportivo</string>
+    <string name="title_app_full">Análisis de Apuestas Deportivas</string>
+    <string name="subtitle_app_tactical">Inteligencia táctica y gestión de riesgo</string>
+
+    <!-- Navegación inferior -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_results">Resultados</string>
+    <string name="nav_history">Historial</string>
+
+    <!-- Pantalla Principal (Home) -->
+    <string name="section_match_builder">Configurar partido</string>
+    <string name="label_match_date">Fecha de los partidos</string>
+    <string name="cd_select_date">Seleccionar fecha</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="label_league">Liga o competición</string>
+    <string name="placeholder_select_league">Selecciona una liga</string>
+    <string name="label_home_team">Equipo local</string>
+    <string name="label_away_team">Equipo visitante</string>
+    <string name="placeholder_select_team">Selecciona un equipo</string>
+    <string name="picker_title_home">Seleccionar equipo local</string>
+    <string name="picker_title_away">Seleccionar equipo visitante</string>
+    <string name="search_team_placeholder">Buscar equipo o escribir uno nuevo...</string>
+    <string name="cd_clear_search">Limpiar búsqueda</string>
+    <string name="filter_all_leagues">Todas las ligas (%1$d)</string>
+    <string name="btn_add_custom_team">Agregar \"%1$s\" a la base de datos</string>
+    <string name="empty_search_teams">No se encontraron equipos con ese nombre.</string>
+    <string name="cd_swap_teams">Intercambiar equipo local y visitante</string>
+    <string name="btn_add_match">Agregar partido</string>
+    <string name="error_same_team">El equipo local y visitante deben ser distintos.</string>
+    <string name="error_duplicate_match">Este partido ya está en la lista del día.</string>
+
+    <string name="section_daily_matches">Partidos del día (%1$d)</string>
+    <string name="empty_matches_title">Sin partidos agregados</string>
+    <string name="empty_matches_subtitle">Elige una liga, selecciona el equipo local y visitante, y agrégalos para analizarlos con IA.</string>
+    <string name="cd_remove_match">Eliminar partido</string>
+    <string name="btn_analyze_matches">Analizar Partidos</string>
+
+    <!-- Pantalla de Resultados -->
+    <string name="results_title">Resultados del análisis</string>
+    <string name="results_date_badge">Jornada: %1$s</string>
+    <string name="loading_ai_title">Analizando encuentros...</string>
+    <string name="loading_ai_subtitle">Evaluando tendencias, riesgo y probabilidades con Gemini IA.</string>
+    <string name="error_ai_title">No se pudo completar el análisis</string>
+    <string name="btn_retry">Reintentar análisis</string>
+    <string name="empty_results_title">Aún no hay resultados</string>
+    <string name="empty_results_subtitle">Agrega uno o más partidos en la pantalla de inicio y pulsa \"Analizar Partidos\".</string>
+    <string name="btn_go_to_home">Ir a Inicio</string>
+    <string name="btn_save_history">Guardar en historial</string>
+    <string name="btn_saved_history">Guardado en historial</string>
+
+    <!-- Campos exactos de cada tarjeta de resultado -->
+    <string name="label_result_match">Partido:</string>
+    <string name="label_result_date">Fecha:</string>
+    <string name="label_result_selection">Selección:</string>
+    <string name="label_result_confidence">Confianza:</string>
+    <string name="label_result_exact_score">Marcador exacto proyectado:</string>
+    <string name="label_result_risk">Riesgo:</string>
+    <string name="label_result_reasoning">Razonamiento:</string>
+    <string name="label_result_limitation">Limitación:</string>
+
+    <!-- Cuadro de factibilidad / decisión de apuesta -->
+    <string name="summary_card_title">Resumen de factibilidad</string>
+    <string name="summary_feasible_count">Factibles</string>
+    <string name="summary_caution_count">Cautela</string>
+    <string name="summary_avoid_count">No apostar</string>
+    <string name="summary_avg_confidence">Confianza media: %1$d%%</string>
+    <string name="verdict_question_label">Decisión de apuesta</string>
+    <string name="verdict_bet_yes">SÍ APOSTAR • FACTIBLE</string>
+    <string name="verdict_bet_caution">CON CAUTELA • STAKE BAJO</string>
+    <string name="verdict_bet_no">NO APOSTAR • NO FACTIBLE</string>
+    <string name="verdict_desc_yes">Confianza sólida (%1$d%%). Opción factible de riesgo controlado según el análisis.</string>
+    <string name="verdict_desc_caution">Confianza moderada (%1$d%%). Es viable únicamente con monto bajo y precaución.</string>
+    <string name="verdict_desc_no">No es factible apostar (%1$d%%). Riesgo elevado o resultado incierto: mejor evitar.</string>
+    <string name="confidence_scale_legend">&lt;55% No apostar  •  55–69% Cautela  •  70%+ Factible</string>
+
+    <!-- Pantalla de Historial -->
+    <string name="history_title">Historial de análisis</string>
+    <string name="empty_history_title">Tu historial está vacío</string>
+    <string name="empty_history_subtitle">Guarda tus análisis generados por la IA para consultarlos o compararlos más tarde.</string>
+    <string name="history_matches_count">%1$d partido(s) analizado(s)</string>
+    <string name="btn_view_detail">Ver detalle</string>
+    <string name="cd_delete_history">Eliminar entrada del historial</string>
+    <string name="cd_back">Volver</string>
+    <string name="detail_title">Detalle del análisis</string>
+    <string name="snackbar_saved">Análisis guardado en el historial local</string>
+    <string name="snackbar_deleted">Entrada eliminada del historial</string>
+</resources>
